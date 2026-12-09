@@ -4,6 +4,28 @@ from datetime import timedelta
 from flask import Flask
 
 
+from flask import Flask
+
+
+def create_app():
+    app = Flask(__name__)
+
+    # Import route modules
+    from .routes import main, auth, booking, doctors, health, staff, admin
+
+    # Register website routes
+    app.register_blueprint(main.bp)
+    app.register_blueprint(auth.bp)
+    app.register_blueprint(booking.bp)
+    app.register_blueprint(doctors.bp)
+    app.register_blueprint(health.bp)
+    app.register_blueprint(staff.bp)
+    app.register_blueprint(admin.bp)
+
+    return app
+
+
+
 def create_app():
     app = Flask(__name__)
     app.config["SECRET_KEY"] = os.getenv("SECRET_KEY", "dev-only")
