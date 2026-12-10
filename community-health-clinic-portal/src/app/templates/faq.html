@@ -2,5 +2,40 @@
 {% block title %}faq{% endblock %}
 {% block content %}
   {% include "partials/navbar.html" %}
-  <h1>faq</h1>
+  <section class="faq-hero"
+           style="background-image: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)), url('{{ url_for('static', filename='img/background2.png') }}')">
+    <div class="welcome-overlayed">
+      <h1>Frequently Asked Questions</h1>
+      <p>Find answers to common questions about our clinic and services.</p>
+    </div>
+  </section>
+
+  <section class="faq-section" aria-label="Frequently asked questions">
+    <div class="faq-grid">
+      <details class="faq-card">
+        <summary>What services do you offer?</summary>
+        <p>We offer doctor consultations, health checks, child care, and vaccinations. Visit our <a href="{{ url_for('main.services') }}">Services page</a> for more information.</p>
+      </details>
+
+      <details class="faq-card">
+        <summary>How do I book an appointment?</summary>
+        <p>Visit the <a href="{{ url_for('main.book') }}">appointment booking page</a> to get started. You can also contact the clinic for assistance.</p>
+      </details>
+
+      <details class="faq-card">
+        <summary>What are your operating hours?</summary>
+        <p>We are open Monday to Friday, 08:00–17:00.</p>
+      </details>
+
+      <details class="faq-card">
+        <summary>Do I need to register?</summary>
+        <p>Register for a patient account to use the portal. Go to the <a href="{{ url_for('main.register') }}">registration page</a> to get started.</p>
+      </details>
+
+      <details class="faq-card">
+        <summary>Can I cancel an appointment?</summary>
+        <p>To request a cancellation, please <a href="{{ url_for('main.contact') }}">contact the clinic</a> by phone at +27 11 123 4567 or email info@communityhealthclinic.co.za.</p>
+      </details>
+    </div>
+  </section>
 {% endblock %}
