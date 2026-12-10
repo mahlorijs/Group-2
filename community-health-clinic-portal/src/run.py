@@ -14,6 +14,11 @@ def create_app():
         return template("index.html")
 
     return app
+    @app.route("/register")
+    def register():
+        return template("register.html")
+
+    return app
 
 if __name__ == "__main__":
     app.run(debug=True)
