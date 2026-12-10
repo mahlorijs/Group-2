@@ -31,6 +31,73 @@ main {
   padding: clamp(1rem, 3vw, 2.5rem);
 }
 
+.welcome-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.clinic-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.site-nav {
+  flex: 1 1 400px;
+  border-radius: 0.5rem;
+  background: var(--primary);
+}
+
+.site-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+.welcome-content {
+  position: relative;
+  min-height: 270px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  filter: blur(5px) brightness(0.65);
+  transform: scale(1.03);
+}
+
+.welcome-overlay {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 80%);
+}
+
 a {
   color: var(--primary);
 }
