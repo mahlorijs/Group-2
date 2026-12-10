@@ -1,0 +1,20 @@
+<header class="welcome-header">
+  <img class="clinic-logo"
+       src="{{ url_for('static', filename='img/logo.png') }}"
+       alt="Sunrise Community Clinic Logo"
+       width="180">
+  <nav class="site-nav" aria-label="Main navigation">
+         <ul class="site-nav__list">
+           <li><a href="{{ url_for('main.register') }}">Register</a></li>
+           <li><a href="{{ url_for('main.home') }}">Index</a></li>
+           <li><a href="{{ url_for('main.contact') }}">Contact</a></li>
+           <li><a href="{{ url_for('main.services') }}">Services</a></li>
+           <li><a href="{{ url_for('main.doctors') }}">Doctors</a></li>
+           <li><a href="{{ url_for('main.health_tips') }}">Health tips</a></li>
+           <li><a href="{{ url_for('main.faq') }}">FAQ</a></li>
+           <li><a href="{{ url_for('main.login') }}">Login</a></li>
+           <li><a href="{{ url_for('main.my_appointments') }}">My appointments</a></li>
+           <li><a href="{{ url_for('main.reset_password') }}">Reset password</a></li>
+         </ul>
+  </nav>
+</header>
