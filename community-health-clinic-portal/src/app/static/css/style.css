@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Community Health Clinic Portal - plain CSS, mobile-first, accessible */
 :root {
      --primary:white;
@@ -41,3 +42,293 @@ main {
 .background-image { position: absolute; top: 0; left: 0; display: block; width: 100%; height: 270px; object-fit: cover; filter: blur(5px); transform: scale(1.03); }
 .welcome-overlay { position: relative; z-index: 1; }
 a:focus, button:focus, input:focus, select:focus { outline: 3px solid #ffbf47; }
+=======
+/* Community Health Clinic Portal - mobile-first and accessible */
+:root {
+  --primary: #0b4f8a;
+  --primary-dark: #083c70;
+  --bg: #f5f9fd;
+  --surface: #fff;
+  --surface-blue: #dceeff;
+  --text: #15375d;
+  --muted: #526b84;
+  --border: #c8d8e8;
+  --font-size: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: var(--font-size);
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.welcome-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.clinic-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.site-nav {
+  flex: 1 1 400px;
+  border-radius: 0.5rem;
+  background: var(--primary);
+}
+
+.site-nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+.welcome-content {
+  position: relative;
+  min-height: 270px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  filter: blur(5px) brightness(0.65);
+  transform: scale(1.03);
+}
+
+.welcome-overlay {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 80%);
+}
+
+a {
+  color: var(--primary);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 2fr);
+  gap: clamp(1rem, 2.5vw, 2rem);
+  align-items: start;
+}
+
+.contact-details,
+.message-panel {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgb(15 55 95 / 8%);
+}
+
+.panel-heading {
+  margin: 0;
+  padding: 0.8rem 1.25rem;
+  background: var(--primary);
+  color: #fff;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem 0;
+}
+
+.detail-item:last-child {
+  padding-bottom: 1.25rem;
+}
+
+.detail-icon,
+.find-icon {
+  display: grid;
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface-blue);
+  color: var(--primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.detail-item h3,
+.detail-item p {
+  margin: 0;
+}
+
+.detail-item h3 {
+  font-size: 1.05rem;
+}
+
+.detail-item p {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-weight: 650;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #aebfd1;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+.form-group textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #687f98;
+}
+
+.send-button {
+  justify-self: center;
+  min-width: min(100%, 18rem);
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.send-button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.form-note {
+  margin: -0.5rem 1.25rem 1.25rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.find-us {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--surface-blue);
+}
+
+.find-us h2,
+.find-us p {
+  margin: 0;
+}
+
+.find-us h2 {
+  font-size: 1.2rem;
+}
+
+.find-us p {
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .panel-heading {
+    font-size: 1.2rem;
+  }
+
+  .detail-item {
+    gap: 0.75rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .find-us {
+    align-items: flex-start;
+    padding: 1rem;
+  }
+}
+>>>>>>> 5f8195e268cac0a5f083f722ed19600e063de70e
