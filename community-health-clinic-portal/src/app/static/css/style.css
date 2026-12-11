@@ -417,6 +417,7 @@ select:focus-visible {
 }
  /* end of index and faq css  */
 
+ /* doctors html start */
 .doctors-section {
   margin: 2rem 0;
 }
@@ -433,8 +434,8 @@ select:focus-visible {
   flex: 0 0 150px;
   flex-direction: column;
   align-items: center;
-  width: 150px;
-  height: 280px;
+  width: 450px;
+  height: 380px;
   overflow: hidden;
   padding: 0.75rem;
   border: 1px solid var(--border);
@@ -463,3 +464,38 @@ select:focus-visible {
   margin: 0;
   color: var(--muted);
 }
+
+.doctor-book-button {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.4rem 0.65rem;
+  border-radius: 0.5rem;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.doctor-book-button:hover,
+.doctor-book-button:focus-visible {
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+h1{
+  text-align: center;
+}
+.doctors-hero{
+    background-color: darkblue;
+    color: white;
+}
+p{
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin: 0 auto;
+    max-width: 800px;
+    font-weight: bold;
+}
+/* doctor html end */

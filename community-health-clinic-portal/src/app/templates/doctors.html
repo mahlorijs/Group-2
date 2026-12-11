@@ -2,23 +2,35 @@
 {% block title %}doctors{% endblock %}
 {% block content %}
   {% include "partials/navbar.html" %}
-  <h1>doctors</h1>
+<section class="doctors-hero">
+  <h1>OUR DOCTORS</h1>
+</section>
+<p>Meet our qualified and caring doctors and nurses, here to help you and your family.</p>
 <section class="doctors-section" aria-label="Doctors">
   <div class="doctors-grid">
     <article class="doctor-card">
       <img src="{{ url_for('static', filename='img/doc2.jpg') }}" alt="Dr. John Biyoza" class="doctor-photo">
       <h3>Dr. John Biyoza</h3>
       <p>General Practitioner</p>
+      <a class="doctor-book-button" href="{{ url_for('main.book') }}">Book Appointment</a>
     </article>
     <article class="doctor-card">
       <img src="{{ url_for('static', filename='img/kids.jpg') }}" alt="Dr. Emily Khumalo" class="doctor-photo">
       <h3>Nurse. Emily Khumalo</h3>
       <p>Pediatrician</p>
+      <a class="doctor-book-button" href="{{ url_for('main.book') }}">Book Appointment</a>
     </article>
     <article class="doctor-card">
       <img src="{{ url_for('static', filename='img/adult.jpg') }}" alt="Dr. Siyamthanda SKhosana" class="doctor-photo">
       <h3>Nurse. Siyamthanda SKhosana</h3>
       <p>Cardiologist</p>
+      <a class="doctor-book-button" href="{{ url_for('main.book') }}">Book Appointment</a>
+    </article>
+    <article class="doctor-card">
+      <img src="{{ url_for('static', filename='img/people.png') }}" alt="Dr. Thabo Mokoena" class="doctor-photo">
+      <h3>Dr. Thabo Mokoena</h3>
+      <p>Dermatologist</p>
+      <a class="doctor-book-button" href="{{ url_for('main.book') }}">Book Appointment</a>
     </article>
   </div>
 </section>
