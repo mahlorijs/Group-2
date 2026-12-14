@@ -18,10 +18,6 @@ def create_app():
     def register():
         return template("register.html")
 
-    return app
-    @app.route("/profile")
-    def profile():
-        return template("profile.html")
 
     return app
 
