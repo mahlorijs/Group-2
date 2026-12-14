@@ -499,3 +499,341 @@ p{
     font-weight: bold;
 }
 /* doctor html end */
+/* login html start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.login-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 650px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-left {
+    width: 50%;
+    background-image: url("../img/login-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px;
+    color: white;
+}
+
+.clinic-logo h1 {
+    font-size: 30px;
+    color: #064b91;
+    margin-bottom: 10px;
+}
+
+.clinic-logo p {
+    font-size: 18px;
+    color: #064b91;
+    font-weight: bold;
+}
+
+.welcome-message {
+    background-color: rgba(0, 55, 120, 0.75);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.welcome-message h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.welcome-message p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.left-footer {
+    background-color: #064b91;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.left-footer h3 {
+    font-size: 23px;
+}
+
+.left-footer p {
+    font-size: 16px;
+}
+
+.login-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 450px;
+}
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-heading h1 {
+    color: #064b91;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.login-heading p {
+    color: #555;
+    font-size: 15px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #064b91;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #b8d4f5;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #0875d1;
+    box-shadow: 0 0 5px rgba(8, 117, 209, 0.3);
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.login-options a {
+    color: #0875d1;
+    text-decoration: none;
+}
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #064b91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: #0875d1;
+}
+
+.register-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.register-section p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.register-button {
+    display: block;
+    padding: 13px;
+    border: 2px solid #064b91;
+    border-radius: 8px;
+    color: #064b91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-button:hover {
+    background-color: #064b91;
+    color: white;
+}
+
+.back-home {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.back-home a {
+    color: #0875d1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .login-left {
+        min-height: 350px;
+    }
+
+    .login-right {
+        padding: 30px 20px;
+    }
+
+    .clinic-logo h1 {
+        font-size: 24px;
+    }
+
+    .login-heading h1 {
+        font-size: 24px;
+    }
+
+    .login-options {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 0;
+}
+
+body:has(.login-container) {
+  padding: 30px;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.site-footer {
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: auto;
+}
+
+@media screen and (max-width: 768px) {
+  body:has(.login-container) {
+    padding: 15px;
+  }
+}
+/* login css end */
+
+/* Gugu staff walk in css start */
+
+/* Gugu staff walk in css end */
+
+/* Tumelo staff dashboard css start */
+
+/* Tumelo staff dashboard css end */
+
+/* Lerato announcement css start */
+
+/* Lerato announcement css end */
+
+/* Naledi appointment_confirmation css start */ 
+
+/* Naledi appointment_confirmation css end */
+
+/* Kabelo book appointment css start */
+
+/* Kabelo book appointment css end */
+
+/* Gugu contact us css start */
+
+/* Gugu contact us css end */
+
+/* Tumelo health tips css start */
+
+/* Tumelo health tips css end */
+
+/* Lerato my appointments css start */
+
+/* Lerato my appointments css end */
+
+/* Kabelo profile css start */
+
+/* Kabelo profile css end */
+
+/* Naledi register css start  */
+
+/* Naledi register css end  */
+
+/* Gugu reset_password css start */
+
+/* Gugu reset_password css end */
+
+/* Tumelo admin content css start */
+
+/* Tumelo admin content css end */
+
+/* Tumelo admin dashboard css start */
+
+/* Tumelo admin dashboard css end */
+
+/* Tumelo admin doctor css start */
+
+/* Tumelo admin doctor css end */
+
+/* Tumelo admin services css start */
+
+/* Tumelo admin services css end */
+
+/* Tumelo admin users css start */
+
+/* Tumelo admin users css end */
