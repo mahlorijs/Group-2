@@ -1,5 +1,59 @@
-{% extends "base.html" %}
-{% block title %}admin/doctors{% endblock %}
-{% block content %}
-  <h1>admin/doctors</h1>
+{% extends "base.html" %} {% block title %}doctors{% endblock %} {% block content %}
+<h1>admin/content</h1>
+<div class="dashboard-cards">
+
+    <div class="dashboard-card">
+        <h3>Total Doctors</h3>
+        <h2>12</h2>
+    </div>
+
+    <div class="dashboard-card">
+        <h3>Available Doctors</h3>
+        <h2>10</h2>
+    </div>
+
+    <div class="dashboard-card">
+        <h3>Specialists</h3>
+        <h2>5</h2>
+    </div>
+
+</div>
+
+<div class="dashboard-section">
+
+    <h2>Registered Doctors</h2>
+
+    <button type="button">+ Add New Doctor</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Doctor ID</th>
+                <th>Doctor Name</th>
+                <th>Specialization</th>
+                <th>Contact</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Dr John Smith</td>
+                <td>General Practitioner</td>
+                <td>0123456789</td>
+                <td>Available</td>
+                <td>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</div>
+
 {% endblock %}

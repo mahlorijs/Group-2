@@ -1,5 +1,68 @@
-{% extends "base.html" %}
-{% block title %}admin/dashboard{% endblock %}
-{% block content %}
-  <h1>admin/dashboard</h1>
-{% endblock %}
+ {% extends "base.html" %} {% block title %}dashboard{% endblock %} {% block content %}
+<h1>admin/content</h1>
+<div class="app-layout">
+    <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Community Health Clinic home"><span class="heart">♥</span><span>Community<br>Health Clinic</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#"><span class="nav-icon">▦</span>Dashboard</a>
+            <a class="active" href="#content"><span class="nav-icon">▤</span>Content</a>
+            <a href="#doctors"><span class="nav-icon">♧</span>Doctors</a>
+            <a href="#services"><span class="nav-icon">⚙</span>Services</a>
+            <a href="#users"><span class="nav-icon">♟</span>Users</a>
+            <a class="logout" href="#logout"><span class="nav-icon">⇥</span>Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-area" id="content">
+        <header class="topbar">
+            <button class="menu-button" aria-label="Open menu">☰</button>
+            <button class="account-button"><span class="account-icon">●</span>Admin <span class="chevron">⌄</span></button>
+        </header>
+        <section class="page-content">
+            <h1>Content Management</h1>
+            <p class="subtitle">Manage information displayed on the clinic website.</p>
+
+            <section class="content-card" aria-labelledby="website-content-title">
+                <div class="card-heading">
+                    <h2 id="website-content-title"><span class="document-icon">▤</span>Website Content</h2>
+                    <button class="add-button" type="button">Add New Content <span>＋</span></button>
+                </div>
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Content Name</th>
+                                <th>Description</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Health Tips</td>
+                                <td>Health information for patients</td>
+                                <td><span class="status">Active</span></td>
+                                <td class="actions"><button class="edit-button">✎ Edit</button><button class="delete-button">▣ Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td>FAQ</td>
+                                <td>Frequently asked questions</td>
+                                <td><span class="status">Active</span></td>
+                                <td class="actions"><button class="edit-button">✎ Edit</button><button class="delete-button">▣ Delete</button></td>
+                            </tr>
+                            <tr>
+                                <td>About Us</td>
+                                <td>About our clinic</td>
+                                <td><span class="status">Active</span></td>
+                                <td class="actions"><button class="edit-button">✎ Edit</button><button class="delete-button">▣ Delete</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+    </main>
+</div>
+</body>
+
+</html>

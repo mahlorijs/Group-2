@@ -1,5 +1,170 @@
-{% extends "base.html" %}
-{% block title %}admin/services{% endblock %}
-{% block content %}
-  <h1>admin/services</h1>
-{% endblock %}
+{% extends "base.html" %} {% block title %}services{% endblock %} {% block content %}
+<h1>admin/content</h1>
+<div class="app-shell">
+    <aside class="sidebar">
+        <a class="brand" href="#"><span class="brand-mark">✣</span>Preclinic</a>
+        <button class="clinic-switch"><span class="clinic-logo">◉</span><span><strong>Trustcare Clinic</strong><small>Lasvegas</small></span><span class="dots">⋮</span></button>
+        <nav aria-label="Main menu">
+            <p class="nav-label">Main Menu</p>
+            <a href="#"><span>▦</span>Dashboard <b>›</b></a>
+            <a href="#"><span>♧</span>Applications <b>›</b></a>
+            <a href="#"><span>◉</span>Front End</a>
+            <a href="#"><span>◫</span>Layouts <b>›</b></a>
+            <p class="nav-label section-label">Clinic</p>
+            <a href="#"><span>♙</span>Doctors <b>›</b></a>
+            <a href="#"><span>♟</span>Patients <b>›</b></a>
+            <a href="#"><span>▣</span>Appointments <b>›</b></a>
+            <a href="#"><span>♧</span>Locations</a>
+            <a class="active" href="#services"><span>♧</span>Services</a>
+            <a href="#"><span>♧</span>Specializations</a>
+            <a href="#"><span>◆</span>Assets</a>
+            <a href="#"><span>⌁</span>Activities</a>
+            <a href="#"><span>▱</span>Messages</a>
+            <p class="nav-label section-label">HRM</p>
+            <a href="#"><span>♙</span>Staffs</a>
+            <a href="#"><span>▤</span>Departments</a>
+        </nav>
+    </aside>
+
+    <main class="main-content" id="services">
+        <header class="topbar">
+            <button class="back-button" aria-label="Go back">‹</button>
+            <label class="global-search"><span>⌕</span><input type="search" placeholder="Search"><kbd>⌘</kbd></label>
+            <div class="top-actions"><button class="ai-button">AI Assistance <span>✣</span></button><button class="icon-button" aria-label="Calendar">▦</button><button class="icon-button" aria-label="Settings">⚙</button><button class="icon-button notification" aria-label="Notifications">♧</button>
+                <span class="avatar">A</span>
+            </div>
+        </header>
+
+        <section class="page">
+            <div class="title-row">
+                <div>
+                    <h1>Services <span class="total-pill">Total Services : 565</span></h1>
+                </div>
+                <div class="title-actions"><button class="export-button">Export <span>⌄</span></button><button class="new-button">＋ New Services</button></div>
+            </div>
+            <div class="toolbar"><label class="table-search"><input id="serviceSearch" type="search" placeholder="Search"></label>
+                <div class="table-actions"><button class="filter-button" id="filterButton">⚲ &nbsp;Filter</button><label class="sort-label">Sort By : <select id="sortSelect"><option>Recent</option><option>Service Name</option><option>Price</option></select></label></div>
+            </div>
+
+            <div class="table-frame">
+                <table id="servicesTable">
+                    <thead>
+                        <tr>
+                            <th>Service Name</th>
+                            <th>Department</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th class="actions-head"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>General Consultation</td>
+                            <td>General Medicine</td>
+                            <td>$200</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Dental Cleaning</td>
+                            <td>Dentistry</td>
+                            <td>$180</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Eye Checkup</td>
+                            <td>Ophthalmology</td>
+                            <td>$150</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>X-Ray</td>
+                            <td>Radiology</td>
+                            <td>$80</td>
+                            <td><span class="status inactive-status">Inactive</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Physiotherapy Session</td>
+                            <td>Physiotherapy</td>
+                            <td>$130</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Cardiac Screening</td>
+                            <td>Cardiology</td>
+                            <td>$300</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Skin Allergy Test</td>
+                            <td>Dermatology</td>
+                            <td>$220</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Blood Test</td>
+                            <td>Pathology</td>
+                            <td>$150</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>ENT Consultation</td>
+                            <td>ENT</td>
+                            <td>$230</td>
+                            <td><span class="status inactive-status">Inactive</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                        <tr>
+                            <td>Nutrition Counseling</td>
+                            <td>Nutrition</td>
+                            <td>$250</td>
+                            <td><span class="status active-status">Active</span></td>
+                            <td class="row-actions"><button aria-label="More options">⋮</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <footer class="table-footer"><label class="show-count">Show <select><option>10</option><option>25</option><option>50</option></select> Results</label>
+                <nav class="pagination" aria-label="Pagination"><button aria-label="Previous page">←</button><button>1</button><button class="current">2</button><button>3</button><span>…</span><button>12</button><button aria-label="Next page">→</button></nav>
+            </footer>
+        </section>
+        <footer class="copyright">2025 © Preclinic, All Rights Reserved</footer>
+    </main>
+</div>
+<script>
+    const searchBox = document.querySelector('#serviceSearch');
+    const rows = [...document.querySelectorAll('#servicesTable tbody tr')];
+    searchBox.addEventListener('input', () => {
+        const query = searchBox.value.trim().toLowerCase();
+        rows.forEach(row => row.hidden = !row.innerText.toLowerCase().includes(query));
+    });
+    document.querySelector('#filterButton').addEventListener('click', () => {
+        const activeOnly = rows.some(row => row.dataset.filterActive === 'true');
+        rows.forEach(row => {
+            row.dataset.filterActive = String(!activeOnly);
+            row.hidden = activeOnly ? false : row.querySelector('.status').textContent.trim() !== 'Active';
+        });
+    });
+    document.querySelector('#sortSelect').addEventListener('change', event => {
+        const body = document.querySelector('#servicesTable tbody');
+        const index = event.target.value === 'Price' ? 2 : 0;
+        rows.sort((a, b) => {
+            const left = a.cells[index].textContent.trim();
+            const right = b.cells[index].textContent.trim();
+            return index === 2 ? parseFloat(left.slice(1)) - parseFloat(right.slice(1)) : left.localeCompare(right);
+        }).forEach(row => body.appendChild(row));
+    });
+</script>
+</body>
+
+</html>
+
+Filter files
