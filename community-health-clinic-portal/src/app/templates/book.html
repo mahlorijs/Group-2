@@ -1,4 +1,74 @@
 {% extends "base.html" %} {% block title %}book{% endblock %} {% block content %}
 <h1>book</h1>
+<header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">♥</span><span>Community<br><b>Health Clinic</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#doctors">Doctors</a><a class="current" href="#booking">Appointments</a></nav>
+    <a class="header-button" href="mailto:info@communityclinic.example">Contact the Clinic</a>
+</header>
+
+<main id="home">
+    <section class="hero">
+        <div><span class="eyebrow">WE’RE HERE FOR YOUR HEALTH</span>
+            <h1>Book an appointment<br><span>with our care team.</span></h1>
+            <p>Tell us what kind of care you need and when you’d prefer to visit. Our clinic team will follow up to confirm availability.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="art-circle"></div>
+            <div class="calendar-icon"><span>♥</span><b>＋</b></div><i class="sparkle sparkle-one">✦</i><i class="sparkle sparkle-two">✦</i></div>
+    </section>
+
+    <section class="booking-layout" id="booking">
+        <div class="booking-intro"><span class="eyebrow">APPOINTMENT REQUEST</span>
+            <h2>Plan your clinic visit</h2>
+            <p>Complete the form and our reception team will contact you to confirm your appointment.</p>
+            <div class="info-card"><span class="info-icon">i</span>
+                <p><strong>Need urgent help?</strong><br>If you may be experiencing a medical emergency, contact your local emergency services or go to the nearest emergency department.</p>
+            </div>
+            <div class="help-line"><span>✆</span>
+                <p><strong>Prefer to speak with us?</strong><br>Contact the clinic reception team for assistance.</p>
+            </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+            <div class="form-heading">
+                <div class="form-icon">▣</div>
+                <div>
+                    <h2>Request an appointment</h2>
+                    <p>Fields marked with <span>*</span> are required.</p>
+                </div>
+            </div>
+            <div class="form-grid">
+                <label>Full name <span>*</span><input type="text" name="fullName" placeholder="Enter your full name" autocomplete="name" required></label>
+                <label>Email address <span>*</span><input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+                <label>Phone number <span>*</span><input type="tel" name="phone" placeholder="Enter your phone number" autocomplete="tel" required></label>
+                <label>Service <span>*</span><select name="service" required><option value="">Choose a service</option><option>General consultation</option><option>Dental cleaning</option><option>Eye check-up</option><option>Physiotherapy</option><option>Cardiac screening</option><option>Other service</option></select></label>
+                <label>Preferred doctor<select name="doctor"><option value="">No preference</option><option>Dr John Smith</option><option>Dr Mary Dlamini</option><option>Dr Ahmed Khan</option></select></label>
+                <label>Preferred date <span>*</span><input id="appointmentDate" type="date" name="date" required></label>
+                <label>Preferred time <span>*</span><select name="time" required><option value="">Choose a time</option><option>Morning, 8:00–12:00</option><option>Afternoon, 12:00–16:00</option><option>Any available time</option></select></label>
+                <label class="wide">Reason for visit<textarea name="reason" rows="3" placeholder="Briefly tell us what you need help with"></textarea></label>
+            </div>
+            <label class="consent"><input type="checkbox" required><span>I agree that the clinic may contact me about this appointment request. <b>*</b></span></label>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+            <button class="submit-button" type="submit">Send appointment request <span>→</span></button>
+            <p class="privacy-note">Please don’t include sensitive medical details in this request.</p>
+        </form>
+    </section>
+    <section class="bottom-note" id="services"><span>♥</span>
+        <p><strong>Your wellbeing matters.</strong> Our team is here to help you access the care you need.</p><a id="doctors" href="#booking">Meet our doctors →</a></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">♥</span><span>Community<br><b>Health Clinic</b></span></a>
+    <p>Healthy community, stronger tomorrow.</p><small>© 2025 Community Health Clinic</small></footer>
+<script>
+    const dateInput = document.querySelector('#appointmentDate');
+    dateInput.min = new Date().toISOString().split('T')[0];
+    document.querySelector('#bookingForm').addEventListener('submit', event => {
+        event.preventDefault();
+        const message = document.querySelector('#formMessage');
+        message.textContent = 'Your request is ready. Connect this form to the clinic booking system to send it securely.';
+        message.className = 'form-message success';
+    });
+</script>
+</body>
 
 {% endblock %}
