@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}profile{% endblock %}
 {% block content %}
+{% include "partials/navbar.html" %}
     <div class="profile-container">
 
         <div class="sidebar">
@@ -84,7 +85,7 @@
 
             </div>
 
-            <p class="profile-save-note">You can edit these fields, but changes are not saved after leaving this page.</p>
+            <p class="profile-save-note">You can edit these fields and changes will be saved automatically.</p>
 
         </div>
 
