@@ -1,5 +1,55 @@
-{% extends "base.html" %}
-{% block title %}staff/dashboard{% endblock %}
-{% block content %}
-  <h1>staff/dashboard</h1>
-{% endblock %}
+{% extends "base.html" %} {% block title %}staff/dashboard{% endblock %} {% block content %}
+<h1>staff/dashboard</h1>
+<div class="layout">
+    <aside class="sidebar">
+        <a class="brand" href="#dashboard"><span class="brand-heart">♥</span><span>Community<br>Health Clinic</span></a>
+        <nav aria-label="Main navigation">
+            <a class="active" href="#dashboard"><span>▦</span>Dashboard</a>
+            <a href="#content"><span>▤</span>Content</a>
+            <a href="#doctors"><span></span>Doctors</a>
+            <a href="#services"><span>✚</span>Services</a>
+            <a href="#users"><span>♟</span>Users</a>
+            <a class="logout" href="#logout"><span>⇥</span>Logout</a>
+        </nav>
+    </aside>
+</div>
+<main class="main">
+    <header class="topbar"><button class="menu" aria-label="Menu">☰</button><button class="account"><span class="account-icon">●</span> Admin <span>⌄</span></button></header>
+    <section class="content" id="dashboard">
+        <h1>Administration Dashboard</h1>
+        <p class="intro">Welcome to the Community Health Clinic Administration Centre.</p>
+        <div class="stats">
+            <article class="stat"><span class="stat-icon"></span>
+                <div>Total Patients<strong>150</strong></div>
+            </article>
+            <article class="stat"><span class="stat-icon"></span>
+                <div>Registered Doctors<strong>12</strong></div>
+            </article>
+            <article class="stat"><span class="stat-icon">✚</span>
+                <div>Clinic Services<strong>8</strong></div>
+            </article>
+            <article class="stat"><span class="stat-icon">♟</span>
+                <div>Registered Users<strong>120</strong></div>
+            </article>
+        </div>
+        <div class="lower">
+            <section class="management">
+                <h2><span>⚙</span>Administration Management</h2>
+                <div class="actions">
+                    <a href="#content"><b>▤</b><span>Manage Website<br>Content</span><i>➜</i></a>
+                    <a href="#doctors"><b>♧</b><span>Manage Doctors</span><i>➜</i></a>
+                    <a href="#services"><b>⚙</b><span>Manage Clinic<br>Services</span><i>➜</i></a>
+                    <a href="#users"><b>♟</b><span>Manage Users</span><i>➜</i></a>
+                </div>
+            </section>
+            <aside class="motto">
+                <div class="pulse"><span>⌁</span></div><strong>Healthy Community,<br>Stronger Tomorrow</strong></aside>
+        </div>
+    </section>
+</main>
+</div>
+</body>
+
+</html>
+
+> {% endblock %}

@@ -1,5 +1,91 @@
-{% extends "base.html" %}
-{% block title %}health_tips{% endblock %}
-{% block content %}
-  <h1>health_tips</h1>
+{% extends "base.html" %}health_tips {% block title %}health_tips{% endblock %} {% block content %} health_tips {% block content %}
+
+
+<main id="home">
+    <section class="hero" id="tips">
+        <div class="hero-copy">
+            <span class="eyebrow">YOUR WELLNESS, EVERY DAY</span>
+            <h1>Small steps.<br><span>Healthier living.</span></h1>
+            <p>Simple habits can support your wellbeing. Explore practical tips from your Community Health Clinic team.</p>
+            <a class="hero-button" href="#daily-tips">Explore health tips <span>↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+            <div class="heart-icon">♥</div>
+            <div class="cross-icon">＋</div>
+            <div class="leaf leaf-one">❧</div>
+            <div class="leaf leaf-two">❧</div>
+            <div class="art-caption">A healthier<br>you starts today</div>
+        </div>
+    </section>
+
+    <section class="tips-section" id="daily-tips">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EVERYDAY WELLNESS</span>
+                <h2>Healthy habits to try</h2>
+            </div>
+            <p>Choose one small change to start with, and build from there.</p>
+        </div>
+
+        <div class="tip-grid">
+            <article class="tip-card">
+                <div class="tip-icon water">◉</div>
+                <span class="tip-number">TIP 01</span>
+                <h3>Drink water regularly</h3>
+                <p>Keep water nearby and drink throughout the day. Your needs can vary with activity, weather and health.</p>
+            </article>
+            <article class="tip-card">
+                <div class="tip-icon food">✿</div>
+                <span class="tip-number">TIP 02</span>
+                <h3>Add variety to meals</h3>
+                <p>When you can, include a mix of vegetables, fruit, whole grains and protein in your meals.</p>
+            </article>
+            <article class="tip-card">
+                <div class="tip-icon move">↗</div>
+                <span class="tip-number">TIP 03</span>
+                <h3>Make time to move</h3>
+                <p>Walking, stretching or another activity you enjoy can help you stay active. Start at a pace that feels right.</p>
+            </article>
+            <article class="tip-card">
+                <div class="tip-icon sleep">☾</div>
+                <span class="tip-number">TIP 04</span>
+                <h3>Keep a sleep routine</h3>
+                <p>A regular bedtime and a calm wind-down routine can make it easier to get consistent rest.</p>
+            </article>
+            <article class="tip-card">
+                <div class="tip-icon hands">✋</div>
+                <span class="tip-number">TIP 05</span>
+                <h3>Wash your hands well</h3>
+                <p>Use soap and clean running water, and scrub all parts of your hands before rinsing.</p>
+            </article>
+            <article class="tip-card">
+                <div class="tip-icon check">✓</div>
+                <span class="tip-number">TIP 06</span>
+                <h3>Stay up to date on check-ups</h3>
+                <p>Routine visits are a chance to discuss your health and ask a healthcare professional questions.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="care-callout" id="services">
+        <div class="callout-icon">＋</div>
+        <div>
+            <h2>Questions about your health?</h2>
+            <p>Our clinic team can help you find the right care and answer questions about your wellbeing.</p>
+        </div>
+        <a href="#contact">Get in touch <span>→</span></a>
+    </section>
+
+    <section class="contact-strip" id="contact">
+        <span>Need personal health advice? Contact the clinic or speak with a qualified healthcare professional.</span>
+        <a href="mailto:info@communityclinic.example">Contact our team</a>
+    </section>
+</main>
+
+
+</body>
+
+
 {% endblock %}

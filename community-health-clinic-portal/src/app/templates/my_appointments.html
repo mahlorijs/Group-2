@@ -1,5 +1,191 @@
 {% extends "base.html" %}
 {% block title %}my_appointments{% endblock %}
 {% block content %}
+  {% include "partials/navbar.html" %}
   <h1>my_appointments</h1>
+
+    <!-- PAGE TITLE -->
+    <section class="page-title">
+
+        <h1>Book an Appointment</h1>
+
+        <p>
+            Schedule your appointment with our qualified doctors.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN APPOINTMENT SECTION -->
+    <section class="appointment-container">
+
+
+        <!-- LEFT SIDE: DOCTOR IMAGE -->
+        <div class="appointment-image">
+
+            <img
+                src="{{ url_for('static', filename='img/doc.png') }}"
+                alt="Doctor at Sunrise Community Clinic">
+
+        </div>
+
+
+        <!-- RIGHT SIDE: APPOINTMENT FORM -->
+        <div class="appointment-form">
+
+            <h2>Appointment Form</h2>
+
+            <p>Complete the form below to book your appointment.</p>
+
+
+            <form method="POST" action="">
+
+                <!-- FULL NAME -->
+                <div class="form-group">
+
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="doctor">Select Doctor</label>
+
+                    <select id="doctor" name="doctor" required>
+
+                        <option value="">Choose a doctor</option>
+
+                        <option value="Dr. Thabo Dlamini">
+                            Dr. Thabo Dlamini
+                        </option>
+
+                        <option value="Dr. Nomsa Mthethwa">
+                            Dr. Nomsa Mthethwa
+                        </option>
+
+                        <option value="Dr. Sipho Mahlangu">
+                            Dr. Sipho Mahlangu
+                        </option>
+
+                        <option value="Dr. Lerato Nkosi">
+                            Dr. Lerato Nkosi
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="service">Select Service</label>
+
+                    <select id="service" name="service" required>
+
+                        <option value="">Choose a service</option>
+
+                        <option value="General Check-up">
+                            General Check-up
+                        </option>
+
+                        <option value="Dental Care">
+                            Dental Care
+                        </option>
+
+                        <option value="Vaccination">
+                            Vaccination
+                        </option>
+
+                        <option value="Family Planning">
+                            Family Planning
+                        </option>
+
+                        <option value="Health Screening">
+                            Health Screening
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="date">Appointment Date</label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="time">Appointment Time</label>
+
+                    <input
+                        type="time"
+                        id="time"
+                        name="time"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="reason">Reason for Visit</label>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="3"
+                        placeholder="Describe your reason for visiting">
+                    </textarea>
+
+                </div>
+
+                <button type="submit" class="book-button">
+
+                    Book Appointment
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
 {% endblock %}

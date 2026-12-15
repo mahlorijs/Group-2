@@ -1,5 +1,99 @@
-{% extends "base.html" %}
-{% block title %}admin/content{% endblock %}
-{% block content %}
-  <h1>admin/content</h1>
+{% extends "base.html" %} {% block title %}admin/content{% endblock %} {% block content %}
+<h1>admin/content</h1>
+
+<div class="tabs" role="tablist" aria-label="Content sections">
+    <a class="selected" href="#content">Content</a><a href="#files">Files</a><a href="#media">Media</a>
+</div>
+
+<form class="filters" action="#">
+    <label>Title<input type="search" name="title"></label>
+    <label>Content type<select><option>- Any -</option><option>Article</option><option>Basic page</option></select></label>
+    <label>Published status<select><option>- Any -</option><option>Published</option><option>Unpublished</option></select></label>
+    <label>Language<select><option>- Any -</option><option>English</option></select></label>
+    <button class="filter-button" type="submit">Filter</button>
+</form>
+
+<div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th class="check"><input type="checkbox" aria-label="Select all"></th>
+                <th>Title <span class="sort">≡</span></th>
+                <th>Content type <span class="sort">≡</span></th>
+                <th>Author</th>
+                <th>Status <span class="sort">≡</span></th>
+                <th class="updated">Updated <span>↑</span></th>
+                <th>Operations</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss Alps"></td>
+                <td><a href="#">The Swiss Alps</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:43</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss Cheese"></td>
+                <td><a href="#">The Swiss Cheese</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:19</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss Chocolate"></td>
+                <td><a href="#">The Swiss Chocolate</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:19</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The swiss mountains"></td>
+                <td><a href="#">The swiss mountains</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:18</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss people"></td>
+                <td><a href="#">The Swiss people</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:18</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss Cities"></td>
+                <td><a href="#">The Swiss Cities</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:18</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" aria-label="Select The Swiss Cows"></td>
+                <td><a href="#">The Swiss Cows</a></td>
+                <td>Article</td>
+                <td><a href="#">admin</a></td>
+                <td>Published</td>
+                <td>11/03/2020 - 20:18</td>
+                <td><button class="edit-button">Edit <span>⌄</span></button></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</section>
+</main>
+</div>
 {% endblock %}

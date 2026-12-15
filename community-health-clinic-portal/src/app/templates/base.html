@@ -7,7 +7,6 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-  {% include "partials/navbar.html" %}
   {% include "partials/flash.html" %}
   <main>{% block content %}{% endblock %}</main>
   {% include "partials/footer.html" %}
