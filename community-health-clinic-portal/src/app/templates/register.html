@@ -1,5 +1,41 @@
 {% extends "base.html" %}
-{% block title %}register{% endblock %}
+{% block title %}Register{% endblock %}
 {% block content %}
-  <h1>register</h1>
+  <h1>Patient Registration Form</h1>
+
+  <form action="{{ url_for('main.register') }}" method="POST">
+    <label for="fullname">Full Name:</label>
+    <input id="fullname" type="text" name="fullname" required>
+    <br>
+
+    <label for="dob">Date of Birth:</label>
+    <input id="dob" type="date" name="dob" required>
+    <br>
+
+    <fieldset>
+      <legend>Gender:</legend>
+      <input id="gender-male" type="radio" name="gender" value="Male" required>
+      <label for="gender-male">Male</label>
+      <input id="gender-female" type="radio" name="gender" value="Female">
+      <label for="gender-female">Female</label>
+    </fieldset>
+
+    <label for="phone">Phone Number:</label>
+    <input id="phone" type="tel" name="phone" required>
+    <br>
+
+    <label for="email">Email Address:</label>
+    <input id="email" type="email" name="email">
+    <br>
+
+    <label for="service">Preferred Service:</label>
+    <select id="service" name="service" required>
+      <option value="">Select Service</option>
+      <option value="General Consultation">General Consultation</option>
+      <option value="Child Health">Child Health</option>
+    </select>
+    <br>
+
+    <button type="submit">Register</button>
+  </form>
 {% endblock %}

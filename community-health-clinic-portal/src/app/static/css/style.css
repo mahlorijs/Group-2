@@ -4,3 +4,180 @@
 body { margin: 0; font-family: system-ui, sans-serif; font-size: var(--font-size); line-height: 1.6; background: var(--bg); color: var(--text); }
 main { max-width: 1000px; margin: 0 auto; padding: 1rem; }
 a:focus, button:focus, input:focus, select:focus { outline: 3px solid #ffbf47; }
+.container {
+    width: 65%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #1E90FF;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 100, 0.15);
+}
+
+h1 {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    margin: 10px 0;
+    color: #003366;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    width: 50%;
+    border: 1px solid #1E90FF;
+    border-radius: 6px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid #0066CC;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+button[type="submit"] {
+    background-color: #0066FF;
+    color: white;
+    border: none;
+}
+
+button[type="submit"]:hover {
+    background-color: #003366;
+}
+
+button[type="reset"] {
+    background-color: #DCEBFF;
+    color: #003366;
+    border: 1px solid #1E90FF;
+}
+
+button[type="reset"]:hover {
+    background-color: #B3D1FF;
+}
+
+.success {
+    background-color: #D6F0FF;
+    color: #003366;
+    border: 1px solid #1E90FF;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0F6FF;
+    margin: 0;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    width: 65%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #1E90FF;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 100, 0.15);
+}
+
+h2 {
+    background-color: #0066CC;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+p {
+    text-align: center;
+    color: #003366;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    margin: 10px 0;
+    color: #003366;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    width: 50%;
+    border: 1px solid #1E90FF;
+    border-radius: 6px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid #0066CC;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+button[type="submit"] {
+    background-color: #0066FF;
+    color: white;
+    border: none;
+}
+
+button[type="submit"]:hover {
+    background-color: #003366;
+}
+
+button[type="reset"] {
+    background-color: #DCEBFF;
+    color: #003366;
+    border: 1px solid #1E90FF;
+}
+
+button[type="reset"]:hover {
+    background-color: #B3D1FF;
+}
+
+.success {
+    background-color: #D6F0FF;
+    color: #003366;
+    border: 1px solid #1E90FF;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

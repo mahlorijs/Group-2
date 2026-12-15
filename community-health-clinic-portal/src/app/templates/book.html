@@ -2,4 +2,81 @@
 {% block title %}book{% endblock %}
 {% block content %}
   <h1>book</h1>
+
+    <h2>Book Your Appointment</h2>
+
+    <p>Fill in the form below to book your visit.</p>
+
+
+    <form action="/booking" method="POST">
+
+        <label>Full Name:</label>
+
+        <input type="text"
+        name="fullname"
+        placeholder="Enter your name"
+        required>
+
+        <br>
+
+        <label>Phone Number:</label>
+
+        <input type="tel"
+        name="phone"
+        placeholder="Enter your phone number"
+        required>
+
+        <br>
+
+        <label>Preferred Date:</label>
+
+        <input type="date"
+        name="date"
+        required>
+
+        <br>
+
+        <label>Preferred Service:</label>
+
+        <select name="service" required>
+
+            <option value="">Select Service</option>
+
+            <option>General Consultation</option>
+
+            <option>Child Health</option>
+
+            <option>Immunisation</option>
+
+            <option>Maternal Health</option>
+
+            <option>Chronic Care</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+
+            Book Appointment
+
+        </button>
+
+
+        <button type="reset">
+
+            Clear Form
+
+        </button>
+
+    </form>
+
+    {% if message %}
+    <div class="success">
+        <h3>{{ message }}</h3>
+        <p>Thank you, {{ fullname }}.</p>
+        <p>Your preferred date is {{ date }}.</p>
+        <p>Service: {{ service }}</p>
+    </div>
+    {% endif %}
 {% endblock %}
